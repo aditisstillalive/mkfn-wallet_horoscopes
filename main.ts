@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const HOROSCOPE =
-  "Next week: you finally sell Tuesday; it triples Wednesday. Lucky color: green, on everyone else's screen.";
+  "Wallet, next week: you finally sell Tuesday; it triples Wednesday. Lucky color: green, on everyone else's screen.";
 
 const MAX_CHARS = 140;
 const MAX_WORDS = 20;
